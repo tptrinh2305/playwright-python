@@ -14,11 +14,11 @@ print(is_done, type(is_done))
 print(f"{name} has priority {priority_level} with rate {pass_rate}")
 
 
-status = "don't know"
+status = "failed"
 
 if status == "passed":
     print("Passed")
 elif status == "failed":
-    print("Failed")
+    print("Bug")
 else:
-    print("N/A")
+    print("Not run")
